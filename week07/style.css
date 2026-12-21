@@ -26,3 +26,67 @@
   color: white;
   text-align: center;
 }
+.hero h2 {
+  font-size: 48px;
+}
+/* 2. 圓角 CTA 按鈕樣式設定 */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: white;
+  color: #333;
+  text-decoration: none;
+  border-radius: 30px;
+}
+.about {
+  max-width: 800px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+.menu { 
+  max-width: 1200px; 
+  margin: auto; 
+  padding: 60px 20px; 
+} 
+.menu-grid { 
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 30px; 
+} 
+.menu-card { 
+  overflow: hidden; 
+  border-radius: 15px; 
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1); 
+  background: white; 
+} 
+.menu-card img { 
+  width: 100%; 
+  display: block; 
+} 
+.menu-card h3, .menu-card p { 
+  padding: 0 20px; 
+}
+.gallery {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.gallery-grid img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
