@@ -3,14 +3,15 @@
   justify-content: space-between;
   align-items: center;
   padding: 20px 40px;
-  background: #222;
+  background: #2d313b;
   color: white;
 }
+
 .site-header h1 {
   margin: 0;
 }
 .site-header nav a {
-  color: white;
+  color: rgb(231, 231, 240);
   text-decoration: none;
   margin-left: 20px;
 }
@@ -29,7 +30,6 @@
 .hero h2 {
   font-size: 48px;
 }
-/* 2. 圓角 CTA 按鈕樣式設定 */
 .btn {
   display: inline-block;
   padding: 12px 30px;
@@ -39,33 +39,35 @@
   border-radius: 30px;
 }
 .about {
-  max-width: 800px;
+  max-width: 580px;
   margin: auto;
   padding: 60px 20px;
   text-align: center;
 }
-.menu { 
-  max-width: 1200px; 
-  margin: auto; 
-  padding: 60px 20px; 
-} 
-.menu-grid { 
-  display: grid; 
-  grid-template-columns: repeat(3, 1fr); 
-  gap: 30px; 
-} 
-.menu-card { 
-  overflow: hidden; 
-  border-radius: 15px; 
-  box-shadow: 0 5px 20px rgba(0,0,0,0.1); 
-  background: white; 
-} 
-.menu-card img { 
-  width: 100%; 
-  display: block; 
-} 
-.menu-card h3, .menu-card p { 
-  padding: 0 20px; 
+.menu {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.menu-card {
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  background: rgb(187, 184, 184);
+}
+.menu-card img {
+  width: 100%;
+  display: block;
+}
+.menu-card h3,
+.menu-card p {
+  padding: 0 20px;
 }
 .gallery {
   max-width: 1200px;
@@ -84,9 +86,8 @@
   border-radius: 12px;
 }
 .footer {
-  background: #222;
+  background: #2d313b;
   color: white;
   text-align: center;
   padding: 30px 20px;
 }
-
